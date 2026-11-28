@@ -1,0 +1,20 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+catboost_info/
+
+# Data & Large Artifacts
+data/
+*.csv
+*.xlsx
+*.zip
+*.pkl
+*.joblib
+*.pth
+
+# OS
+.DS_Store
+Thumbs.db
